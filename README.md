@@ -32,7 +32,7 @@ Built by GitHub Actions on **ZMK v0.3 (Zephyr 3.5.0)**. See `config/west.yml` an
 ### USB
 
 ```bash
-system_profiler SPUSBDataType | grep -B2 -A10 -i macropad
+system_profiler SPUSBHostDataType | grep -B2 -A10 -i macropad   # SPUSBDataType is empty on recent macOS
 ```
 
 You should see `Macropad 3x3`, Vendor ID `0x1d50`, Product ID `0x615e`, Manufacturer `ZMK Project`.
