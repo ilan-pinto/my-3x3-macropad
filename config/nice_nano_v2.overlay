@@ -1,0 +1,30 @@
+/*
+ * Board-level fixes for this SuperMini nRF52840 (built as nice_nano_v2).
+ * ZMK applies this file to every nice_nano_v2 build in this repo,
+ * including settings_reset.
+ * NOTE: ZMK uses only the FIRST overlay it finds in config/. If you ever add
+ * config/macropad.overlay, move this block into it.
+ *
+ * Flash layout for this board's bootloader:
+ * nice_nano_v2 assumes the nice!nano bootloader with SoftDevice S140 6.1.1,
+ * where the app starts at 0x26000. This board shipped with the Seeed XIAO
+ * nRF52840 bootloader (Board-ID: Seeed_XIAO_nRF52840_Sense), which carries
+ * SoftDevice S140 7.3.0 and jumps to the app at 0x27000. Firmware built for
+ * 0x26000 never runs on it.
+ *
+ * Storage (0xec000) and bootloader (0xf4000) locations are unchanged.
+ * If you ever switch to the nice!nano bootloader, delete this file.
+ */
+&flash0 {
+    partitions {
+        /delete-node/ partition@0;
+        /delete-node/ partition@26000;
+
+        sd_partition: partition@0 {
+            reg = <0x00000000 0x00027000>;
+        };
+        code_partition: partition@27000 {
+            reg = <0x00027000 0x000c5000>;
+        };
+    };
+};

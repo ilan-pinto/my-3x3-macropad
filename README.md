@@ -16,11 +16,12 @@ Built by GitHub Actions on **ZMK v0.3 (Zephyr 3.5.0)**. See `config/west.yml` an
 ## Flashing
 
 1. Double-tap RST. A drive appears (often `NICENANO`).
-2. **Check the bootloader first:** open `INFO_UF2.TXT` on that drive. It should show
-   `Board-ID: nRF52840-nicenano…` and `SoftDevice: S140 6.1.1`. If it says the SoftDevice is
-   *not found*, or shows another version, the bootloader is not nice!nano-compatible: the
-   firmware gets written at `0x26000` but never runs. Fix this by flashing the nice!nano
-   bootloader update.
+2. **Bootloader:** this board shipped with the **Seeed XIAO nRF52840** bootloader
+   (`INFO_UF2.TXT` → `Board-ID: Seeed_XIAO_nRF52840_Sense`, SoftDevice S140 7.3.0), which starts
+   the app at `0x27000`. Stock `nice_nano_v2` firmware targets `0x26000` (nice!nano bootloader,
+   S140 6.1.1) and silently never runs on it. `config/nice_nano_v2.overlay` moves the app to
+   `0x27000`, so every build in this repo matches this bootloader. If you ever put the nice!nano
+   bootloader on the board, delete that file.
 3. First time, or after any other firmware: flash `settings_reset…uf2`. Wait about 5 s, then
    double-tap RST again.
 4. Drag the firmware `.uf2` onto the drive. The drive ejects itself; macOS may warn
