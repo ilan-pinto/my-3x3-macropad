@@ -6,7 +6,7 @@
     combos {
         compatible = "zmk,combos";
         
-        // Pressing Key 1 (index 0) and Key 3 (index 2) together resets BT pairing
+        // Key 1 (0) + Key 3 (2) pressed together clears BT bonds
         combo_bt_pair {
             timeout-ms = <50>;
             key-positions = <0 2>;
