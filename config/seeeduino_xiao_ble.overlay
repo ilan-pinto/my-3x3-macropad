@@ -1,0 +1,13 @@
+/*
+ * Board-level tweaks for this XIAO-size nRF52840 clone (applies to every
+ * seeeduino_xiao_ble build here, including settings_reset).
+ * NOTE: ZMK uses only the FIRST overlay it finds in config/. If you ever add
+ * config/macropad.overlay, move this into it.
+ *
+ * ZMK's XIAO board enables the external QSPI flash (P25Q16H) of the genuine
+ * Seeed board. ZMK doesn't use it, and a clone may not have that chip, so keep
+ * it off. That matches the nice_nano_v2 builds that already booted on this board.
+ */
+&qspi {
+    status = "disabled";
+};

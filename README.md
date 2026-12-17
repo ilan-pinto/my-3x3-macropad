@@ -1,7 +1,25 @@
 # 3×3 Macropad — ZMK config
 
-SuperMini nRF52840 (built as `nice_nano_v2`), 9 direct-wired switches sending `F13`–`F21`.
+XIAO-size nRF52840 clone (built as `seeeduino_xiao_ble`), 9 direct-wired switches sending `F13`–`F21`.
 Key 1 + Key 3 together = `&bt BT_CLR`.
+
+## Wiring
+
+One leg of every switch goes to **GND**. The other leg goes to the XIAO pad silkscreened:
+
+| Key | Pad | nRF GPIO | Sends |
+|---|---|---|---|
+| 1 | D2 | P0.28 | F13 |
+| 2 | D3 | P0.29 | F14 |
+| 3 | D4 | P0.04 | F15 |
+| 4 | D5 | P0.05 | F16 |
+| 5 | D6 | P1.11 | F17 |
+| 6 | D7 | P1.12 | F18 |
+| 7 | D8 | P1.13 | F19 |
+| 8 | D9 | P1.14 | F20 |
+| 9 | D10 | P1.15 | F21 |
+
+Don't short **5V** or **3V3** to GND: they sit next to GND on the same edge.
 
 Built by GitHub Actions on **ZMK v0.3 (Zephyr 3.5.0)**. See `config/west.yml` and `.github/workflows/build.yml`.
 
@@ -9,19 +27,19 @@ Built by GitHub Actions on **ZMK v0.3 (Zephyr 3.5.0)**. See `config/west.yml` an
 
 | File | Use |
 |---|---|
-| `macropad-nice_nano_v2-zmk.uf2` | Normal firmware |
-| `macropad-nice_nano_v2-usb-logging.uf2` | Same firmware plus a USB serial log console, for debugging |
-| `settings_reset-nice_nano_v2-zmk.uf2` | Wipes stored settings and BLE bonds |
+| `macropad-seeeduino_xiao_ble-zmk.uf2` | Normal firmware |
+| `macropad-seeeduino_xiao_ble-usb-logging.uf2` | Same firmware plus a USB serial log console, for debugging |
+| `settings_reset-seeeduino_xiao_ble-zmk.uf2` | Wipes stored settings and BLE bonds |
 
 ## Flashing
 
-1. Double-tap RST. A drive appears (often `NICENANO`).
-2. **Bootloader:** this board shipped with the **Seeed XIAO nRF52840** bootloader
+1. Double-tap RST. A drive appears.
+2. **Bootloader:** the board runs the **Seeed XIAO nRF52840** bootloader
    (`INFO_UF2.TXT` → `Board-ID: Seeed_XIAO_nRF52840_Sense`, SoftDevice S140 7.3.0), which starts
-   the app at `0x27000`. Stock `nice_nano_v2` firmware targets `0x26000` (nice!nano bootloader,
-   S140 6.1.1) and silently never runs on it. `config/nice_nano_v2.overlay` moves the app to
-   `0x27000`, so every build in this repo matches this bootloader. If you ever put the nice!nano
-   bootloader on the board, delete that file.
+   the app at `0x27000`. The `seeeduino_xiao_ble` board already links there. Firmware built for
+   `nice_nano_v2` targets `0x26000` and silently never runs on this board.
+   `config/seeeduino_xiao_ble.*` sets the internal RC clock and turns off the QSPI flash driver,
+   since a clone may not have that chip.
 3. First time, or after any other firmware: flash `settings_reset…uf2`. Wait about 5 s, then
    double-tap RST again.
 4. Drag the firmware `.uf2` onto the drive. The drive ejects itself; macOS may warn
@@ -44,7 +62,7 @@ open **Karabiner-EventViewer** and press each key. You should see `f13` … `f21
 
 ### USB logging build (if nothing shows up)
 
-Flash `macropad-nice_nano_v2-usb-logging.uf2`, then:
+Flash `macropad-seeeduino_xiao_ble-usb-logging.uf2`, then:
 
 ```bash
 ls /dev/tty.usbmodem*

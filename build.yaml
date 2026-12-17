@@ -1,15 +1,15 @@
 include:
   # Normal firmware
-  - board: nice_nano_v2
+  - board: seeeduino_xiao_ble
     shield: macropad
 
   # Same firmware plus a USB serial log console (shows up as /dev/tty.usbmodem*).
   # Flash this one when debugging boot / USB / BLE problems.
-  - board: nice_nano_v2
+  - board: seeeduino_xiao_ble
     shield: macropad
     snippet: zmk-usb-logging
-    artifact-name: macropad-nice_nano_v2-usb-logging
+    artifact-name: macropad-seeeduino_xiao_ble-usb-logging
 
   # Wipes stored settings and BLE bonds. Flash once, then flash the normal firmware.
-  - board: nice_nano_v2
+  - board: seeeduino_xiao_ble
     shield: settings_reset
