@@ -5,21 +5,22 @@ Key 1 + Key 3 together = `&bt BT_CLR`.
 
 ## Wiring
 
-One leg of every switch goes to **GND**. The other leg goes to the XIAO pad silkscreened:
+One leg of every switch goes to **GND**. The other leg goes to this pad (top view, USB-C at the top; this clone labels pads by GPIO number):
 
-| Key | Pad | nRF GPIO | Sends |
-|---|---|---|---|
-| 1 | D2 | P0.28 | F13 |
-| 2 | D3 | P0.29 | F14 |
-| 3 | D4 | P0.04 | F15 |
-| 4 | D5 | P0.05 | F16 |
-| 5 | D6 | P1.11 | F17 |
-| 6 | D7 | P1.12 | F18 |
-| 7 | D8 | P1.13 | F19 |
-| 8 | D9 | P1.14 | F20 |
-| 9 | D10 | P1.15 | F21 |
+| Key | Silkscreen | XIAO pin | nRF GPIO | Sends |
+|---|---|---|---|---|
+| 1 | 028 | D2 | P0.28 | F13 |
+| 2 | 029 | D3 | P0.29 | F14 |
+| 3 | 004 | D4 | P0.04 | F15 |
+| 4 | 005 | D5 | P0.05 | F16 |
+| 5 | 111 | D6 | P1.11 | F17 |
+| 6 | 112 | D7 | P1.12 | F18 |
+| 7 | 113 | D8 | P1.13 | F19 |
+| 8 | 114 | D9 | P1.14 | F20 |
+| 9 | 115 | D10 | P1.15 | F21 |
 
-Don't short **5V** or **3V3** to GND: they sit next to GND on the same edge.
+Left edge, top to bottom: `002 003 028 029 004 005 111`. Right edge: `5V GND 3V3 115 114 113 112`.
+Leave `002`, `003`, `5V` and `3V3` unconnected. Never short **5V** or **3V3** to GND: they sit right next to it.
 
 Built by GitHub Actions on **ZMK v0.3 (Zephyr 3.5.0)**. See `config/west.yml` and `.github/workflows/build.yml`.
 
