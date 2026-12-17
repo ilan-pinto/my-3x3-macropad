@@ -1,3 +1,15 @@
 include:
+  # Normal firmware
   - board: nice_nano_v2
     shield: macropad
+
+  # Same firmware plus a USB serial log console (shows up as /dev/tty.usbmodem*).
+  # Flash this one when debugging boot / USB / BLE problems.
+  - board: nice_nano_v2
+    shield: macropad
+    snippet: zmk-usb-logging
+    artifact-name: macropad-nice_nano_v2-usb-logging
+
+  # Wipes stored settings and BLE bonds. Flash once, then flash the normal firmware.
+  - board: nice_nano_v2
+    shield: settings_reset
