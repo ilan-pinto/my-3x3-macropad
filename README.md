@@ -22,6 +22,11 @@ One leg of every switch goes to **GND**. The other leg goes to this pad (top vie
 Left edge, top to bottom: `002 003 028 029 004 005 111`. Right edge: `5V GND 3V3 115 114 113 112`.
 Leave `002`, `003`, `5V` and `3V3` unconnected. Never short **5V** or **3V3** to GND: they sit right next to it.
 
+![Wiring schematic: 9 switches, shared GND and the optional battery](docs/wiring.svg)
+
+On an original Seeed XIAO nRF52840, use the `D2`–`D10` labels instead of the clone's GPIO numbers.
+When you solder from the back, the key order is mirrored: Key 1 is at the top right.
+
 Built by GitHub Actions on **ZMK v0.3 (Zephyr 3.5.0)**. See `config/west.yml` and `.github/workflows/build.yml`.
 
 ## 3D-printed case

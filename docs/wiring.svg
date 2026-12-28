@@ -1,0 +1,186 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 1010" width="1100" height="1010" font-family="-apple-system, Segoe UI, Helvetica, Arial, sans-serif" role="img" aria-label="Wiring schematic for the 3x3 macropad">
+<rect x="0" y="0" width="1100" height="1010" rx="0" fill="#fff" stroke="none" stroke-width="2"/>
+<text x="40" y="46" font-size="26" text-anchor="start" fill="#1f2328" font-weight="700">3×3 macropad wiring</text>
+<text x="40" y="74" font-size="15" text-anchor="start" fill="#59636e" font-weight="400">Board seen from the top, USB-C at the top. Pins show the clone label first, then the original XIAO label.</text>
+<rect x="430" y="125" width="240" height="350" rx="12" fill="#f6f8fa" stroke="#1f2328" stroke-width="2"/>
+<rect x="510" y="107" width="80" height="40" rx="8" fill="#d1d9e0" stroke="#1f2328" stroke-width="2"/>
+<text x="550" y="133" font-size="14" text-anchor="middle" fill="#1f2328" font-weight="600">USB-C</text>
+<text x="568" y="186" font-size="16" text-anchor="middle" fill="#1f2328" font-weight="700">nRF52840</text>
+<text x="568" y="207" font-size="14" text-anchor="middle" fill="#59636e" font-weight="400">XIAO size</text>
+<circle cx="430" cy="170" r="7" fill="#afb8c1"/>
+<text x="446" y="175" font-size="14" text-anchor="start" fill="#59636e" font-weight="400">002 / D0</text>
+<text x="414" y="175" font-size="13" text-anchor="end" fill="#59636e" font-weight="400">leave empty</text>
+<circle cx="430" cy="216" r="7" fill="#afb8c1"/>
+<text x="446" y="221" font-size="14" text-anchor="start" fill="#59636e" font-weight="400">003 / D1</text>
+<text x="414" y="221" font-size="13" text-anchor="end" fill="#59636e" font-weight="400">leave empty</text>
+<circle cx="430" cy="262" r="7" fill="#0969da"/>
+<text x="446" y="267" font-size="14" text-anchor="start" fill="#1f2328" font-weight="600">028 / D2</text>
+<polyline points="430,262 304,262" fill="none" stroke="#0969da" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="256,262 130,262" fill="none" stroke="#1f2328" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="256" cy="262" r="5" fill="#fff" stroke="#1f2328" stroke-width="2.5"/>
+<circle cx="304" cy="262" r="5" fill="#fff" stroke="#1f2328" stroke-width="2.5"/>
+<polyline points="256,249 304,249" fill="none" stroke="#1f2328" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="280,249 280,242" fill="none" stroke="#1f2328" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="130" cy="262" r="5" fill="#1f2328"/>
+<text x="320" y="254" font-size="14" text-anchor="start" fill="#1f2328" font-weight="600">Key 1 · F13</text>
+<circle cx="430" cy="308" r="7" fill="#0969da"/>
+<text x="446" y="313" font-size="14" text-anchor="start" fill="#1f2328" font-weight="600">029 / D3</text>
+<polyline points="430,308 304,308" fill="none" stroke="#0969da" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="256,308 130,308" fill="none" stroke="#1f2328" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="256" cy="308" r="5" fill="#fff" stroke="#1f2328" stroke-width="2.5"/>
+<circle cx="304" cy="308" r="5" fill="#fff" stroke="#1f2328" stroke-width="2.5"/>
+<polyline points="256,295 304,295" fill="none" stroke="#1f2328" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="280,295 280,288" fill="none" stroke="#1f2328" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="130" cy="308" r="5" fill="#1f2328"/>
+<text x="320" y="300" font-size="14" text-anchor="start" fill="#1f2328" font-weight="600">Key 2 · F14</text>
+<circle cx="430" cy="354" r="7" fill="#0969da"/>
+<text x="446" y="359" font-size="14" text-anchor="start" fill="#1f2328" font-weight="600">004 / D4</text>
+<polyline points="430,354 304,354" fill="none" stroke="#0969da" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="256,354 130,354" fill="none" stroke="#1f2328" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="256" cy="354" r="5" fill="#fff" stroke="#1f2328" stroke-width="2.5"/>
+<circle cx="304" cy="354" r="5" fill="#fff" stroke="#1f2328" stroke-width="2.5"/>
+<polyline points="256,341 304,341" fill="none" stroke="#1f2328" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="280,341 280,334" fill="none" stroke="#1f2328" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="130" cy="354" r="5" fill="#1f2328"/>
+<text x="320" y="346" font-size="14" text-anchor="start" fill="#1f2328" font-weight="600">Key 3 · F15</text>
+<circle cx="430" cy="400" r="7" fill="#0969da"/>
+<text x="446" y="405" font-size="14" text-anchor="start" fill="#1f2328" font-weight="600">005 / D5</text>
+<polyline points="430,400 304,400" fill="none" stroke="#0969da" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="256,400 130,400" fill="none" stroke="#1f2328" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="256" cy="400" r="5" fill="#fff" stroke="#1f2328" stroke-width="2.5"/>
+<circle cx="304" cy="400" r="5" fill="#fff" stroke="#1f2328" stroke-width="2.5"/>
+<polyline points="256,387 304,387" fill="none" stroke="#1f2328" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="280,387 280,380" fill="none" stroke="#1f2328" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="130" cy="400" r="5" fill="#1f2328"/>
+<text x="320" y="392" font-size="14" text-anchor="start" fill="#1f2328" font-weight="600">Key 4 · F16</text>
+<circle cx="430" cy="446" r="7" fill="#0969da"/>
+<text x="446" y="451" font-size="14" text-anchor="start" fill="#1f2328" font-weight="600">111 / D6</text>
+<polyline points="430,446 304,446" fill="none" stroke="#0969da" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="256,446 130,446" fill="none" stroke="#1f2328" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="256" cy="446" r="5" fill="#fff" stroke="#1f2328" stroke-width="2.5"/>
+<circle cx="304" cy="446" r="5" fill="#fff" stroke="#1f2328" stroke-width="2.5"/>
+<polyline points="256,433 304,433" fill="none" stroke="#1f2328" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="280,433 280,426" fill="none" stroke="#1f2328" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="130" cy="446" r="5" fill="#1f2328"/>
+<text x="320" y="438" font-size="14" text-anchor="start" fill="#1f2328" font-weight="600">Key 5 · F17</text>
+<circle cx="670" cy="170" r="7" fill="#afb8c1"/>
+<text x="654" y="175" font-size="14" text-anchor="end" fill="#59636e" font-weight="400">5V</text>
+<text x="686" y="175" font-size="13" text-anchor="start" fill="#59636e" font-weight="400">leave empty</text>
+<circle cx="670" cy="216" r="7" fill="#1f2328"/>
+<text x="654" y="221" font-size="14" text-anchor="end" fill="#1f2328" font-weight="600">GND</text>
+<polyline points="670,216 970,216" fill="none" stroke="#1f2328" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="670" cy="262" r="7" fill="#afb8c1"/>
+<text x="654" y="267" font-size="14" text-anchor="end" fill="#59636e" font-weight="400">3V3</text>
+<text x="686" y="267" font-size="13" text-anchor="start" fill="#59636e" font-weight="400">leave empty</text>
+<circle cx="670" cy="308" r="7" fill="#0969da"/>
+<text x="654" y="313" font-size="14" text-anchor="end" fill="#1f2328" font-weight="600">115 / D10</text>
+<polyline points="670,308 796,308" fill="none" stroke="#0969da" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="844,308 970,308" fill="none" stroke="#1f2328" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="796" cy="308" r="5" fill="#fff" stroke="#1f2328" stroke-width="2.5"/>
+<circle cx="844" cy="308" r="5" fill="#fff" stroke="#1f2328" stroke-width="2.5"/>
+<polyline points="796,295 844,295" fill="none" stroke="#1f2328" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="820,295 820,288" fill="none" stroke="#1f2328" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="970" cy="308" r="5" fill="#1f2328"/>
+<text x="780" y="300" font-size="14" text-anchor="end" fill="#1f2328" font-weight="600">Key 9 · F21</text>
+<circle cx="670" cy="354" r="7" fill="#0969da"/>
+<text x="654" y="359" font-size="14" text-anchor="end" fill="#1f2328" font-weight="600">114 / D9</text>
+<polyline points="670,354 796,354" fill="none" stroke="#0969da" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="844,354 970,354" fill="none" stroke="#1f2328" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="796" cy="354" r="5" fill="#fff" stroke="#1f2328" stroke-width="2.5"/>
+<circle cx="844" cy="354" r="5" fill="#fff" stroke="#1f2328" stroke-width="2.5"/>
+<polyline points="796,341 844,341" fill="none" stroke="#1f2328" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="820,341 820,334" fill="none" stroke="#1f2328" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="970" cy="354" r="5" fill="#1f2328"/>
+<text x="780" y="346" font-size="14" text-anchor="end" fill="#1f2328" font-weight="600">Key 8 · F20</text>
+<circle cx="670" cy="400" r="7" fill="#0969da"/>
+<text x="654" y="405" font-size="14" text-anchor="end" fill="#1f2328" font-weight="600">113 / D8</text>
+<polyline points="670,400 796,400" fill="none" stroke="#0969da" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="844,400 970,400" fill="none" stroke="#1f2328" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="796" cy="400" r="5" fill="#fff" stroke="#1f2328" stroke-width="2.5"/>
+<circle cx="844" cy="400" r="5" fill="#fff" stroke="#1f2328" stroke-width="2.5"/>
+<polyline points="796,387 844,387" fill="none" stroke="#1f2328" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="820,387 820,380" fill="none" stroke="#1f2328" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="970" cy="400" r="5" fill="#1f2328"/>
+<text x="780" y="392" font-size="14" text-anchor="end" fill="#1f2328" font-weight="600">Key 7 · F19</text>
+<circle cx="670" cy="446" r="7" fill="#0969da"/>
+<text x="654" y="451" font-size="14" text-anchor="end" fill="#1f2328" font-weight="600">112 / D7</text>
+<polyline points="670,446 796,446" fill="none" stroke="#0969da" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="844,446 970,446" fill="none" stroke="#1f2328" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="796" cy="446" r="5" fill="#fff" stroke="#1f2328" stroke-width="2.5"/>
+<circle cx="844" cy="446" r="5" fill="#fff" stroke="#1f2328" stroke-width="2.5"/>
+<polyline points="796,433 844,433" fill="none" stroke="#1f2328" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="820,433 820,426" fill="none" stroke="#1f2328" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="970" cy="446" r="5" fill="#1f2328"/>
+<text x="780" y="438" font-size="14" text-anchor="end" fill="#1f2328" font-weight="600">Key 6 · F18</text>
+<polyline points="970,216 970,540 130,540 130,262" fill="none" stroke="#1f2328" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="550" y="530" font-size="15" text-anchor="middle" fill="#1f2328" font-weight="600">One shared GND wire joins the other leg of all 9 switches</text>
+<polyline points="300,572 340,572" fill="none" stroke="#0969da" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="350" y="577" font-size="14" text-anchor="start" fill="#1f2328" font-weight="400">key wire</text>
+<polyline points="450,572 490,572" fill="none" stroke="#1f2328" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="500" y="577" font-size="14" text-anchor="start" fill="#1f2328" font-weight="400">ground (GND)</text>
+<circle cx="630" cy="572" r="5" fill="#1f2328"/>
+<text x="644" y="577" font-size="14" text-anchor="start" fill="#1f2328" font-weight="400">wires joined</text>
+<polyline points="40,605 1060,605" fill="none" stroke="#d1d9e0" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="40" y="640" font-size="17" text-anchor="start" fill="#1f2328" font-weight="700">Keys from the front</text>
+<text x="40" y="662" font-size="14" text-anchor="start" fill="#59636e" font-weight="400">How you type on it</text>
+<rect x="40" y="680" width="54" height="54" rx="8" fill="#f6f8fa" stroke="#1f2328" stroke-width="2"/>
+<text x="67" y="714" font-size="20" text-anchor="middle" fill="#1f2328" font-weight="700">1</text>
+<rect x="102" y="680" width="54" height="54" rx="8" fill="#f6f8fa" stroke="#1f2328" stroke-width="2"/>
+<text x="129" y="714" font-size="20" text-anchor="middle" fill="#1f2328" font-weight="700">2</text>
+<rect x="164" y="680" width="54" height="54" rx="8" fill="#f6f8fa" stroke="#1f2328" stroke-width="2"/>
+<text x="191" y="714" font-size="20" text-anchor="middle" fill="#1f2328" font-weight="700">3</text>
+<rect x="40" y="742" width="54" height="54" rx="8" fill="#f6f8fa" stroke="#1f2328" stroke-width="2"/>
+<text x="67" y="776" font-size="20" text-anchor="middle" fill="#1f2328" font-weight="700">4</text>
+<rect x="102" y="742" width="54" height="54" rx="8" fill="#f6f8fa" stroke="#1f2328" stroke-width="2"/>
+<text x="129" y="776" font-size="20" text-anchor="middle" fill="#1f2328" font-weight="700">5</text>
+<rect x="164" y="742" width="54" height="54" rx="8" fill="#f6f8fa" stroke="#1f2328" stroke-width="2"/>
+<text x="191" y="776" font-size="20" text-anchor="middle" fill="#1f2328" font-weight="700">6</text>
+<rect x="40" y="804" width="54" height="54" rx="8" fill="#f6f8fa" stroke="#1f2328" stroke-width="2"/>
+<text x="67" y="838" font-size="20" text-anchor="middle" fill="#1f2328" font-weight="700">7</text>
+<rect x="102" y="804" width="54" height="54" rx="8" fill="#f6f8fa" stroke="#1f2328" stroke-width="2"/>
+<text x="129" y="838" font-size="20" text-anchor="middle" fill="#1f2328" font-weight="700">8</text>
+<rect x="164" y="804" width="54" height="54" rx="8" fill="#f6f8fa" stroke="#1f2328" stroke-width="2"/>
+<text x="191" y="838" font-size="20" text-anchor="middle" fill="#1f2328" font-weight="700">9</text>
+<text x="300" y="640" font-size="17" text-anchor="start" fill="#1f2328" font-weight="700">Keys from the back</text>
+<text x="300" y="662" font-size="14" text-anchor="start" fill="#59636e" font-weight="400">How you see them while soldering</text>
+<rect x="300" y="680" width="54" height="54" rx="8" fill="#f6f8fa" stroke="#1f2328" stroke-width="2"/>
+<text x="327" y="714" font-size="20" text-anchor="middle" fill="#1f2328" font-weight="700">3</text>
+<rect x="362" y="680" width="54" height="54" rx="8" fill="#f6f8fa" stroke="#1f2328" stroke-width="2"/>
+<text x="389" y="714" font-size="20" text-anchor="middle" fill="#1f2328" font-weight="700">2</text>
+<rect x="424" y="680" width="54" height="54" rx="8" fill="#f6f8fa" stroke="#1f2328" stroke-width="2"/>
+<text x="451" y="714" font-size="20" text-anchor="middle" fill="#1f2328" font-weight="700">1</text>
+<rect x="300" y="742" width="54" height="54" rx="8" fill="#f6f8fa" stroke="#1f2328" stroke-width="2"/>
+<text x="327" y="776" font-size="20" text-anchor="middle" fill="#1f2328" font-weight="700">6</text>
+<rect x="362" y="742" width="54" height="54" rx="8" fill="#f6f8fa" stroke="#1f2328" stroke-width="2"/>
+<text x="389" y="776" font-size="20" text-anchor="middle" fill="#1f2328" font-weight="700">5</text>
+<rect x="424" y="742" width="54" height="54" rx="8" fill="#f6f8fa" stroke="#1f2328" stroke-width="2"/>
+<text x="451" y="776" font-size="20" text-anchor="middle" fill="#1f2328" font-weight="700">4</text>
+<rect x="300" y="804" width="54" height="54" rx="8" fill="#f6f8fa" stroke="#1f2328" stroke-width="2"/>
+<text x="327" y="838" font-size="20" text-anchor="middle" fill="#1f2328" font-weight="700">9</text>
+<rect x="362" y="804" width="54" height="54" rx="8" fill="#f6f8fa" stroke="#1f2328" stroke-width="2"/>
+<text x="389" y="838" font-size="20" text-anchor="middle" fill="#1f2328" font-weight="700">8</text>
+<rect x="424" y="804" width="54" height="54" rx="8" fill="#f6f8fa" stroke="#1f2328" stroke-width="2"/>
+<text x="451" y="838" font-size="20" text-anchor="middle" fill="#1f2328" font-weight="700">7</text>
+<text x="600" y="640" font-size="17" text-anchor="start" fill="#1f2328" font-weight="700">Battery (optional, add it last)</text>
+<text x="600" y="662" font-size="14" text-anchor="start" fill="#59636e" font-weight="400">Pads are on the underside. Follow the printed + and −.</text>
+<rect x="600" y="690" width="160" height="140" rx="10" fill="#f6f8fa" stroke="#1f2328" stroke-width="2"/>
+<text x="614" y="718" font-size="13" text-anchor="start" fill="#59636e" font-weight="400">Board underside</text>
+<rect x="728" y="738" width="20" height="16" rx="0" fill="#e3b341" stroke="#1f2328" stroke-width="2"/>
+<rect x="728" y="788" width="20" height="16" rx="0" fill="#e3b341" stroke="#1f2328" stroke-width="2"/>
+<text x="718" y="751" font-size="14" text-anchor="end" fill="#1f2328" font-weight="600">B+ / BAT+</text>
+<text x="718" y="801" font-size="14" text-anchor="end" fill="#1f2328" font-weight="600">B− / BAT−</text>
+<rect x="820" y="726" width="46" height="90" rx="5" fill="#fff" stroke="#1f2328" stroke-width="2"/>
+<text x="843" y="844" font-size="13" text-anchor="middle" fill="#59636e" font-weight="400">PH 2.0 plug</text>
+<rect x="930" y="716" width="130" height="110" rx="8" fill="#f6f8fa" stroke="#1f2328" stroke-width="2"/>
+<text x="1005" y="766" font-size="15" text-anchor="middle" fill="#1f2328" font-weight="700">LiPo 1S</text>
+<text x="1005" y="787" font-size="14" text-anchor="middle" fill="#59636e" font-weight="400">3.7 V</text>
+<polyline points="748,746 930,746" fill="none" stroke="#cf222e" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="748,796 930,796" fill="none" stroke="#1f2328" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="940" y="752" font-size="20" text-anchor="start" fill="#cf222e" font-weight="700">+</text>
+<text x="940" y="802" font-size="20" text-anchor="start" fill="#1f2328" font-weight="700">−</text>
+<polyline points="40,885 1060,885" fill="none" stroke="#d1d9e0" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="40" y="915" font-size="16" text-anchor="start" fill="#1f2328" font-weight="700">Before you connect power</text>
+<text x="40" y="940" font-size="14" text-anchor="start" fill="#1f2328" font-weight="400">•  5V and 3V3 sit right next to GND. With no power connected, check with a meter that neither one beeps with GND.</text>
+<text x="40" y="963" font-size="14" text-anchor="start" fill="#1f2328" font-weight="400">•  Never connect the battery to 5V or 3V3. Check + and − at the plug itself, because wire colours can be swapped.</text>
+<text x="40" y="986" font-size="14" text-anchor="start" fill="#1f2328" font-weight="400">•  Test all 9 keys on USB first. Solder the battery cable only after that, with the battery and USB unplugged.</text>
+</svg>
