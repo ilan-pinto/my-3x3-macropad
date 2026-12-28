@@ -24,6 +24,21 @@ Leave `002`, `003`, `5V` and `3V3` unconnected. Never short **5V** or **3V3** to
 
 Built by GitHub Actions on **ZMK v0.3 (Zephyr 3.5.0)**. See `config/west.yml` and `.github/workflows/build.yml`.
 
+## 3D-printed case
+
+> **Not test-printed yet.** The fit and strength are only calculated, so have someone qualified
+> check the design before you use it, especially around the battery.
+
+| File | What it is |
+|---|---|
+| `case/macropad_case_502540.3mf` | Case and battery cover together, laid out for a Bambu P2S |
+| `case/macropad_502540_case.stl` | Case only (86 × 86 × 34 mm) |
+| `case/macropad_502540_cover.stl` | Battery cover only (47.4 × 45.1 × 8.4 mm) |
+
+- Made for a 502540 LiPo battery (40 × 25 × 5 mm) and a XIAO-size board.
+- The cover is held by four M3×8 screws.
+- The 80 × 80 × 1.5 mm switch plate and the keycaps are not included here.
+
 ## Firmware files (Actions → latest run → `firmware` artifact)
 
 | File | Use |
