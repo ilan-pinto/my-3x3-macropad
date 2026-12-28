@@ -3,6 +3,10 @@
 XIAO-size nRF52840 clone (built as `seeeduino_xiao_ble`), 9 direct-wired switches sending `F13`–`F21`.
 Key 1 + Key 3 together = `&bt BT_CLR`.
 
+**Controller:** [Seeed Studio XIAO nRF52840](https://www.seeedstudio.com/Seeed-XIAO-BLE-nRF52840-p-5201.html)
+([pinout and docs](https://wiki.seeedstudio.com/XIAO_BLE/)). This build was made on a XIAO-size clone; the original uses the same pin positions.
+Get the version without pre-soldered pins if you use the printed case.
+
 ## Wiring
 
 One leg of every switch goes to **GND**. The other leg goes to this pad (top view, USB-C at the top; this clone labels pads by GPIO number):
